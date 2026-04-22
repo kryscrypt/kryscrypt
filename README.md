@@ -1,5 +1,5 @@
 ### <img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" width="100px" alt="К’юбей махає"> Hi there!
-💿 I’m Krystyna — a Python developer and future cybersecurity student (in progress).
+💿 I’m Krystyna — a Python developer and cybersecurity student (in progress).
 
 📱 I enjoy understanding how things work, especially where data, privacy, and a bit of chaos come together.
 
